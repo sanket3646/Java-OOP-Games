@@ -12,7 +12,9 @@ public class Main {
           String guessResult = guessGame.checkGuess(guess);
           System.out.println(guessResult);
       }while(!guessGame.gameOver());
+  
     }
+		
 
     System.out.println("You win bro! \nAttempts : " + guessGame.attempts);
 }

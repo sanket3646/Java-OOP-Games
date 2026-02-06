@@ -28,7 +28,7 @@ public class GuessGame {
     return "";
     
   }
-
+	
   public boolean gameOver(){
     return isGameOver;
   }
